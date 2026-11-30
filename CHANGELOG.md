@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.1.0...v1.1.1) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **monet:** remove as default since it's not working in new versions ([fabc811](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/fabc8112067c7889af4492ec558896b7935b80a0))
+
 ## [1.1.0](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.0.0...v1.1.0) (2026-11-30)
 
 ### ✨ New Features

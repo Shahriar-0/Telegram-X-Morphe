@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-30T22:41:33",
-  "description": "## [1.1.0](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.0.0...v1.1.0) (2026-11-30)\n\n### ✨ New Features\n\n* monet support ([ec7299c](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/ec7299c7d82da5596eeebdcaee5e05dbbd186f3b))\n\n### 🚀 Updated App Support\n\n* add Telegram X 0.29.2.1834 ARM64 support ([8fa582b](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/8fa582ba349e6e5be9fac759fc98c3baed578b35))",
-  "download_url": "https://github.com/Shahriar-0/Telegram-X-Morphe/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-11-30T23:14:10",
+  "description": "## [1.1.1](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.1.0...v1.1.1) (2026-11-30)\n\n### 🐛 Bug Fixes\n\n* **monet:** remove as default since it's not working in new versions ([fabc811](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/fabc8112067c7889af4492ec558896b7935b80a0))",
+  "download_url": "https://github.com/Shahriar-0/Telegram-X-Morphe/releases/download/v1.1.1/patches-1.1.1.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
