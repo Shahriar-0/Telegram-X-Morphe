@@ -1,3 +1,9 @@
+## [1.1.2](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.1.1...v1.1.2) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **telegramx:** remove universals ([260ebe2](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/260ebe2506f26f5ad3833a47262c9db9c653e257))
+
 ## [1.1.1](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.1.0...v1.1.1) (2026-11-30)
 
 ### 🐛 Bug Fixes
