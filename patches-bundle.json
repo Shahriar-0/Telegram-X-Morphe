@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-10-21T21:32:25",
-  "description": "## 1.0.0 (2026-10-21)\n\n### 🐛 Bug Fixes\n\n* **telegramx:** block sponsored-message requests ([cdf38fb](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/cdf38fb15bf19d121eca146afefbdf66d820514e))\n* **telegramx:** declare universal APK target ([2f23d0a](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/2f23d0a410a546710d9941cbd562208f4ad8f736))",
-  "download_url": "https://github.com/Shahriar-0/Telegram-X-Morphe/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-11-30T22:41:33",
+  "description": "## [1.1.0](https://github.com/Shahriar-0/Telegram-X-Morphe/compare/v1.0.0...v1.1.0) (2026-11-30)\n\n### ✨ New Features\n\n* monet support ([ec7299c](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/ec7299c7d82da5596eeebdcaee5e05dbbd186f3b))\n\n### 🚀 Updated App Support\n\n* add Telegram X 0.29.2.1834 ARM64 support ([8fa582b](https://github.com/Shahriar-0/Telegram-X-Morphe/commit/8fa582ba349e6e5be9fac759fc98c3baed578b35))",
+  "download_url": "https://github.com/Shahriar-0/Telegram-X-Morphe/releases/download/v1.1.0/patches-1.1.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
