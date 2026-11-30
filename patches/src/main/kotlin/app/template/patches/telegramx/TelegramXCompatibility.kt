@@ -11,7 +11,6 @@ internal val COMPATIBILITY_TELEGRAM_X = Compatibility(
     appIconColor = 0x3F73A8,
     targets = listOf(
         AppTarget(version = "0.29.2.1834-arm64-v8a"),
-        AppTarget(version = "0.29.2.1834-universal"),
-        AppTarget(version = "0.29.1.1817-universal")
+        AppTarget(version = "0.29.1.1817-arm64-v8a")
     )
 )
