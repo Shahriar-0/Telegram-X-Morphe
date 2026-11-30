@@ -19,7 +19,7 @@ private fun target(owner: String, method: String, args: List<String>, result: St
 val monetAccentPatch = bytecodePatch(
     name = "Monet accent theme",
     description = "Adds Android’s wallpaper-based Monet palette to Telegram X surfaces, text, and controls.",
-    default = true
+    default = false
 ) {
     compatibleWith(COMPATIBILITY_TELEGRAM_X)
     extendWith("extensions/extension.mpe")
